@@ -69,7 +69,13 @@ package_release.bat none skip
 
 :: Bump patch (1.1.110 -> 1.1.111) and skip changelog prompt:
 package_release.bat patch skip
+
+:: Package + sync docs/checksums to public-release/ + upload to iarxii/SpiritLlama Releases:
+package_release.bat patch skip publish
 ```
+
+> **Public Distribution Submodule (`public-release/` → `https://github.com/iarxii/SpiritLlama`):**  
+> When `publish` is passed (or `-PublishPublic` on `scripts\stage_release.ps1`), public-facing `README.md`, `docs\RELEASE_PACKAGING_REQUIREMENTS.md`, `LICENSE`, `version.json`, and `SHA256SUMS.txt` are synced and pushed to `public-release/` (`main`), and the `.exe` setup + `-portable.zip` + `SHA256SUMS.txt` assets are uploaded via `gh` to `https://github.com/iarxii/SpiritLlama/releases`.
 
 ---
 
