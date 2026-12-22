@@ -2,7 +2,7 @@
   <img src="assets/SpiritLlama_Logo.svg" alt="SpiritLlama Desktop" width="96" />
 </p>
 
-<h1 align="center">SpiritLlama Desktop — Alpha v1.1.136</h1>
+<h1 align="center">SpiritLlama Desktop — Alpha v1.2.2</h1>
 
 <p align="center">
   <strong>Local Vulkan LLM + CodexSpaces Agentic Desktop Harness (Windows x64)</strong><br/>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/iarxii/SpiritLlama/releases/latest">
-    <img src="https://img.shields.io/badge/Download-Alpha%20v1.1.136-FD3D13?style=for-the-badge" alt="Download Alpha v1.1.136" />
+    <img src="https://img.shields.io/badge/Download-Alpha%20v1.2.2-FD3D13?style=for-the-badge" alt="Download Alpha v1.2.2" />
   </a>
 </p>
 
@@ -23,8 +23,8 @@ Binary installers and portable archives are hosted on [**GitHub Releases**](http
 
 | Package | Description | Download |
 | :--- | :--- | :--- |
-| **Windows Setup Installer (`.exe`)** | Recommended wizard installer (`~59.4 MB`). Installs Desktop & Start Menu shortcuts, checks WebView2 Runtime, and isolates user logs/config under `%LocalAppData%\SpiritLlama`. | [Download Setup `.exe`](https://github.com/iarxii/SpiritLlama/releases/download/v1.1.136-alpha/SpiritLlama-Alpha-v1.1.136+20261214-1245-35bda5b-win-x64-setup.exe) |
-| **Portable Archive (`.zip`)** | Extract-and-run self-contained folder (`~92.2 MB`) including `portable.mode` so config and logs stay inside the extracted directory. | [Download Portable `.zip`](https://github.com/iarxii/SpiritLlama/releases/download/v1.1.136-alpha/SpiritLlama-Alpha-v1.1.136%2B20261214-1245-35bda5b-win-x64-portable.zip) |
+| **Windows Setup Installer (`.exe`)** | Recommended wizard installer (`~59.4 MB`). Installs Desktop & Start Menu shortcuts, checks WebView2 Runtime, and isolates user logs/config under `%LocalAppData%\SpiritLlama`. | [Download Setup `.exe`](https://github.com/iarxii/SpiritLlama/releases/download/v1.2.2-alpha/SpiritLlama-Alpha-v1.2.2+20261222-1003-8a30acf-win-x64-setup.exe) |
+| **Portable Archive (`.zip`)** | Extract-and-run self-contained folder (`~92.2 MB`) including `portable.mode` so config and logs stay inside the extracted directory. | [Download Portable `.zip`](https://github.com/iarxii/SpiritLlama/releases/download/v1.2.2-alpha/SpiritLlama-Alpha-v1.2.2%2B20261222-1003-8a30acf-win-x64-portable.zip) |
 | **Checksums (`SHA256SUMS.txt`)** | SHA-256 verification hashes for all release binaries. | [`SHA256SUMS.txt`](SHA256SUMS.txt) |
 
 ---
@@ -56,7 +56,7 @@ See [`docs/RELEASE_PACKAGING_REQUIREMENTS.md`](docs/RELEASE_PACKAGING_REQUIREMEN
 ## Verifying Download Integrity (PowerShell)
 
 ```powershell
-Get-FileHash .\SpiritLlama-Alpha-v1.1.136+20261214-1245-35bda5b-win-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\SpiritLlama-Alpha-v1.2.2+20261222-1003-8a30acf-win-x64-setup.exe -Algorithm SHA256
 ```
 Compare the lowercase hash output against [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
